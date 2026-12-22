@@ -1,8 +1,8 @@
 <h1 align="center"><b>Hey , I'm Manuel Calvo! </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
-<img align="right" width=300px alt="Unicorn" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExamd1MzFsdDllNWdzZmx5bWk2cXl1cWR3OGNlaWdsamlpNXI1a2IyZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width=300px alt="Programming" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExamd1MzFsdDllNWdzZmx5bWk2cXl1cWR3OGNlaWdsamlpNXI1a2IyZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN20xbnVoMDJxdmFmd3owazlpbmNpYzQ4Y3B3ZGxudWpsM2VwNnhqYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/rrasLFSTyi4Th1e8Xo/giphy.gif" width="30px">&nbsp;***About me***
 
 I hold an associate’s degree in Programming and am currently a Computer Engineering student at the UBA. I enjoy building web products that solve specific problems. I’m a full-stack developer: I work on both the front end—using HTML, CSS, JavaScript, and Next—and the back end—using Node, Python, Slim, and Laravel—and I handle the database using SQL. In addition, I handle the infrastructure: I containerize applications with Docker, configure the proxy with Nginx Proxy Manager, and deploy projects with version control on GitHub. I already have real-world projects in production, such as the Taller Gómez.
 - 🏫 I’m currently learning ...
